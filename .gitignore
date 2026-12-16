@@ -9,3 +9,4 @@ models/*.joblib
 reports/
 .env
 .DS_Store
+data/external/
